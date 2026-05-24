@@ -21,12 +21,12 @@ GymPass style app.
 - [X] O usuario nao pode fazer 2 check-ins no mesmo dia;
 - [X] O usuario nao pode fazer check-in se nao estiver perto da academia;
 - [X] O check-in so pode ser validado ate 20 min apos criado;
-- [] O check-in so pode ser validado por administradores;
-- [] A academia so pode ser cadastrada por administradores.
+- [X] O check-in so pode ser validado por administradores;
+- [X] A academia so pode ser cadastrada por administradores.
 
 ## Requisitos não-funcionais
 
 - [X] A senha do usuario precisa estar criptografada;
 - [X] Os dados da aplicacao precisam estar persistidos em um banco PostGreSQL;
-- [] Todas listas de dados precisam estar paginadas com 20 itens por pagina;
-- [] O usuario deve ser identificado por um JWT (JSON Web Token).
+- [X] Todas listas de dados precisam estar paginadas com 20 itens por pagina;
+- [X] O usuario deve ser identificado por um JWT (JSON Web Token).
